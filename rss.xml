@@ -6,7 +6,7 @@
   <link href="http://example.com/rss.xml" rel="self"/>
   
   <link href="http://example.com/"/>
-  <updated>2026-07-09T17:13:30.501Z</updated>
+  <updated>2026-12-06T07:23:14.928Z</updated>
   <id>http://example.com/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>记网站音乐播放器问题排查</title>
+    <link href="http://example.com/2026/12/06/playererror/"/>
+    <id>http://example.com/2026/12/06/playererror/</id>
+    <published>2026-12-05T16:00:00.000Z</published>
+    <updated>2026-12-06T07:23:14.928Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;&lt;strong&gt;&lt;font size=&quot;5&quot;&gt; 网站里音乐播放器出问题的解决&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    <category term="技术" scheme="http://example.com/categories/%E6%8A%80%E6%9C%AF/"/>
+    
+    
+    <category term="Hexo" scheme="http://example.com/tags/Hexo/"/>
+    
+    <category term="Aplayer" scheme="http://example.com/tags/Aplayer/"/>
+    
+    <category term="Meting" scheme="http://example.com/tags/Meting/"/>
+    
+    <category term="player" scheme="http://example.com/tags/player/"/>
+    
+  </entry>
   
   <entry>
     <title>Steam下载游戏图标缺失</title>
@@ -121,11 +146,11 @@
     <category term="生活" scheme="http://example.com/categories/%E7%94%9F%E6%B4%BB/"/>
     
     
-    <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
-    
     <category term="音乐" scheme="http://example.com/tags/%E9%9F%B3%E4%B9%90/"/>
     
     <category term="番剧" scheme="http://example.com/tags/%E7%95%AA%E5%89%A7/"/>
+    
+    <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
     
   </entry>
   
@@ -180,7 +205,7 @@
     <link href="http://example.com/2025/04/05/live/"/>
     <id>http://example.com/2025/04/05/live/</id>
     <published>2025-04-04T16:00:00.000Z</published>
-    <updated>2026-12-06T06:58:53.527Z</updated>
+    <updated>2026-12-06T07:10:06.936Z</updated>
     
     
     <summary type="html">&lt;p&gt;&lt;strong&gt;&lt;font size=&quot;6&quot;&gt;&lt;p style=&quot;text-align:center&quot;&gt; 我的生活&lt;/font&gt;&lt;/p&gt;&lt;/strong&gt;&lt;/p&gt;</summary>
@@ -190,9 +215,9 @@
     <category term="生活" scheme="http://example.com/categories/%E7%94%9F%E6%B4%BB/"/>
     
     
-    <category term="音Mad" scheme="http://example.com/tags/%E9%9F%B3Mad/"/>
-    
     <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
+    
+    <category term="音Mad" scheme="http://example.com/tags/%E9%9F%B3Mad/"/>
     
     <category term="游戏" scheme="http://example.com/tags/%E6%B8%B8%E6%88%8F/"/>
     
