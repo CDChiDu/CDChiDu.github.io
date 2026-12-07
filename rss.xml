@@ -6,7 +6,7 @@
   <link href="http://example.com/rss.xml" rel="self"/>
   
   <link href="http://example.com/"/>
-  <updated>2026-12-06T16:34:06.022Z</updated>
+  <updated>2026-12-07T16:10:18.115Z</updated>
   <id>http://example.com/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="http://example.com/2026/12/06/playererror/"/>
     <id>http://example.com/2026/12/06/playererror/</id>
     <published>2026-12-05T16:00:00.000Z</published>
-    <updated>2026-12-06T16:34:06.022Z</updated>
+    <updated>2026-12-07T16:10:18.115Z</updated>
     
     
     <summary type="html">&lt;p&gt;&lt;strong&gt;&lt;font size=&quot;5&quot;&gt; 网站里音乐播放器出问题的解决&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;</summary>
@@ -79,11 +79,11 @@
     <category term="生活" scheme="http://example.com/categories/%E7%94%9F%E6%B4%BB/"/>
     
     
-    <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
-    
     <category term="音乐" scheme="http://example.com/tags/%E9%9F%B3%E4%B9%90/"/>
     
     <category term="番剧" scheme="http://example.com/tags/%E7%95%AA%E5%89%A7/"/>
+    
+    <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
     
   </entry>
   
@@ -92,7 +92,7 @@
     <link href="http://example.com/2025/10/04/changetheme/"/>
     <id>http://example.com/2025/10/04/changetheme/</id>
     <published>2025-10-03T16:00:00.000Z</published>
-    <updated>2026-12-06T16:23:17.942Z</updated>
+    <updated>2026-12-07T16:12:08.858Z</updated>
     
     
     <summary type="html">&lt;p&gt;&lt;strong&gt;&lt;font size=&quot;5&quot;&gt; 更换了一下网站主题，写一下经历&lt;/font&gt;&lt;/strong&gt;&lt;/p&gt;</summary>
@@ -205,7 +205,7 @@
     <link href="http://example.com/2025/04/05/live/"/>
     <id>http://example.com/2025/04/05/live/</id>
     <published>2025-04-04T16:00:00.000Z</published>
-    <updated>2026-12-06T15:52:41.027Z</updated>
+    <updated>2026-12-07T16:11:04.150Z</updated>
     
     
     <summary type="html">&lt;p&gt;&lt;strong&gt;&lt;font size=&quot;6&quot;&gt;&lt;p style=&quot;text-align:center&quot;&gt; 我的生活&lt;/font&gt;&lt;/p&gt;&lt;/strong&gt;&lt;/p&gt;</summary>
@@ -215,9 +215,9 @@
     <category term="生活" scheme="http://example.com/categories/%E7%94%9F%E6%B4%BB/"/>
     
     
-    <category term="音Mad" scheme="http://example.com/tags/%E9%9F%B3Mad/"/>
-    
     <category term="生活" scheme="http://example.com/tags/%E7%94%9F%E6%B4%BB/"/>
+    
+    <category term="音Mad" scheme="http://example.com/tags/%E9%9F%B3Mad/"/>
     
     <category term="游戏" scheme="http://example.com/tags/%E6%B8%B8%E6%88%8F/"/>
     
